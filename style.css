@@ -1,0 +1,16 @@
+body{
+    color: rgb(0, 0, 0);
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: floralwhite;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+h1{
+    font-size: 2rem;
+    text-transform: uppercase;
+}
+h1,h3{
+    color: aquamarine;
+    margin: 50px 0 20px;
+}
